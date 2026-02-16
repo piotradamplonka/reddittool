@@ -1,0 +1,15 @@
+# Scraped data
+data/
+
+# Old Playwright browser profile (no longer used)
+browser_data/
+
+# CDP proxy profile (temporary)
+.chrome_cdp/
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code
+.claude/
